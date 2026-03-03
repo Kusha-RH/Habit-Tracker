@@ -1,0 +1,37 @@
+{
+  "name": "track-it",
+  "version": "1.0.0",
+  "description": "Daily habit tracker",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kusha-RH/Habit-Tracker.git"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "nodejs",
+    "mongodb",
+    "fullstack",
+    "webapp"
+  ],
+  "author": "Kusha",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Kusha-RH/Habit-Tracker/issues"
+  },
+  "homepage": "https://github.com/Kusha-RH/Habit-Tracker#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
